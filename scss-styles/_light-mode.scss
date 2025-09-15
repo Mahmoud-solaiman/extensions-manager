@@ -1,0 +1,39 @@
+.light-container {
+  background:linear-gradient(180deg, #EBF2FC 0%, #EEF8F9 100%);
+}
+
+.light-header {
+  background-color:#fff;
+
+  & .dark-light-modes {
+    background-color: hsl(0, 0%, 93%);
+  }
+}
+
+.states-container-light {
+  color: hsl(227, 75%, 14%);
+
+  & .states-buttons-container button {
+    color: hsl(227, 75%, 14%);
+    background-color: #fff;
+  }
+
+  & .states-buttons-container .selected {
+    color: #fff;
+    background-color: hsl(3, 86%, 64%);
+  }
+}
+
+.extension-light {
+  background-color:#fff;
+  color:hsl(227, 75%, 14%);
+  border:1px solid hsl(225, 6%, 86%);
+
+  & .extension-info .extension-description {
+    color: hsl(0, 0%, 37%);
+  }
+
+  & .extension-controls .remove-btn {
+    color:hsl(227, 75%, 14%);
+  }
+}

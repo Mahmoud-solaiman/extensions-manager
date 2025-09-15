@@ -1,0 +1,95 @@
+#extensions {
+  margin-top:1.2rem;
+  display:grid;
+  grid-template-columns: repeat(3, 32.3%);
+  gap:1em;
+}
+
+.extension {
+  background-color:hsl(226, 25%, 17%);
+  padding:1.2em;
+  border-radius:10px;
+  border:1px solid hsl(226, 11%, 37%);
+  transition:.4s linear;
+
+  &:hover {
+    scale:1.05;
+  }
+}
+
+.extension-info {
+  display: flex;
+  align-items: center;
+  gap:1em;
+  margin-bottom:2rem;
+}
+
+.extension-description {
+  color:hsl(0, 0%, 78%);
+  font-weight:400;
+  margin-top:.3rem;
+  font-size:.9rem;
+}
+
+.extension-controls {
+  display:flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.remove-btn {
+  font-size:1rem;
+  background-color:transparent;
+  color:#fff;
+  border:1px solid hsl(226, 11%, 37%);
+  border-radius:30px;
+  padding:.6em 1.1em;
+  cursor:pointer;
+  transition: .2s linear;
+  font-weight:600;
+  
+  &:focus {
+    outline: 2px solid hsl(3, 86%, 64%);
+    outline-offset: 2px;
+    background-color: hsl(226, 11%, 37%);
+  }
+
+  &:hover {
+    background-color:hsl(3, 71%, 56%);
+    border-color:hsl(3, 71%, 56%);
+    color:hsl(227, 75%, 14%); 
+  }
+}
+
+.toggle-container {
+  display:flex;
+  align-items: center;
+  width:50px;
+  height:25px;
+  background-color: hsl(226, 11%, 37%);
+  border-radius: 30px;
+  padding:.1em;
+  cursor:pointer;
+  transition: .2s linear;
+
+  &:focus {
+    outline: 2px solid hsl(3, 86%, 64%);
+    outline-offset: 2px;
+  }
+
+  & .toggle-circle {
+    transition: .2s linear;
+    height:22px;
+    width:22px;
+    border-radius:50%;
+    background-color:#fff;
+  }
+}
+
+.toggled {
+  background-color: hsl(3, 86%, 64%);
+
+  & .toggle-circle {
+    translate: 125% 0;
+  }
+}

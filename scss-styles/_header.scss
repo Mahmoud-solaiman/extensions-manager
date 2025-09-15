@@ -1,0 +1,26 @@
+.header {
+  display:flex;
+  align-items:center;
+  justify-content: space-between;
+  background-color:hsl(226, 25%, 17%);
+  padding:.8em 1.4em;
+  border-radius:13px;
+
+  & .dark-light-modes {
+    background-color:hsl(225, 23%, 24%);
+    padding:.6em 1em;
+    border-radius:8px;
+    cursor:pointer;
+    transition: .4s linear;
+
+    &:focus {
+      outline: 2px solid hsl(3, 86%, 64%);
+      outline-offset: 2px;
+      background-color: hsl(226, 11%, 37%);
+    }
+
+    &:hover {
+      background-color: hsl(226, 11%, 37%);
+    }
+  }
+}

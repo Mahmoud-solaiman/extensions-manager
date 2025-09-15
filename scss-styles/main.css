@@ -1,0 +1,239 @@
+* {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+@font-face {
+  font-family: "Noto Sans";
+  src: url("../fonts/NotoSans-Italic-VariableFont_wdth,wght.ttf") format("truetype-variations");
+  font-style: italic;
+  font-weight: 100 900;
+}
+@font-face {
+  font-family: "Noto Sans";
+  src: url("../fonts/NotoSans-VariableFont_wdth,wght.ttf") format("truetype-variations");
+  font-style: normal;
+  font-weight: 100 900;
+}
+body {
+  font-family: "Noto Sans";
+  color: #fff;
+}
+
+.container {
+  height: auto;
+  background: linear-gradient(180deg, #040918 0%, #091540 100%);
+  padding: 2em 5em 2em 8em;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: hsl(226, 25%, 17%);
+  padding: 0.8em 1.4em;
+  border-radius: 13px;
+}
+.header .dark-light-modes {
+  background-color: hsl(225, 23%, 24%);
+  padding: 0.6em 1em;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.4s linear;
+}
+.header .dark-light-modes:focus {
+  outline: 2px solid hsl(3, 86%, 64%);
+  outline-offset: 2px;
+  background-color: hsl(226, 11%, 37%);
+}
+.header .dark-light-modes:hover {
+  background-color: hsl(226, 11%, 37%);
+}
+
+.states-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #fff;
+  margin-top: 2.3rem;
+}
+
+.states-buttons-container button {
+  color: #fff;
+  background-color: hsl(225, 23%, 24%);
+  border: none;
+  padding: 0.6em 1.3em;
+  font-size: 1.2rem;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-right: 0.3rem;
+  transition: 0.4s linear;
+  font-weight: 600;
+}
+.states-buttons-container button:focus {
+  outline: 2px solid hsl(3, 86%, 64%);
+  outline-offset: 2px;
+  background-color: hsl(226, 11%, 37%);
+}
+.states-buttons-container button:hover {
+  background-color: hsl(226, 11%, 37%);
+}
+
+.states-buttons-container .selected {
+  color: hsl(225, 23%, 24%);
+  background-color: hsl(3, 86%, 64%);
+}
+.states-buttons-container .selected:focus {
+  background-color: hsl(3, 86%, 64%);
+  outline-color: #fff;
+}
+.states-buttons-container .selected:hover {
+  background-color: rgba(242, 92, 84, 0.8);
+}
+
+#extensions {
+  margin-top: 1.2rem;
+  display: grid;
+  grid-template-columns: repeat(3, 32.3%);
+  gap: 1em;
+}
+
+.extension {
+  background-color: hsl(226, 25%, 17%);
+  padding: 1.2em;
+  border-radius: 10px;
+  border: 1px solid hsl(226, 11%, 37%);
+  transition: 0.4s linear;
+}
+.extension:hover {
+  scale: 1.05;
+}
+
+.extension-info {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  margin-bottom: 2rem;
+}
+
+.extension-description {
+  color: hsl(0, 0%, 78%);
+  font-weight: 400;
+  margin-top: 0.3rem;
+  font-size: 0.9rem;
+}
+
+.extension-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.remove-btn {
+  font-size: 1rem;
+  background-color: transparent;
+  color: #fff;
+  border: 1px solid hsl(226, 11%, 37%);
+  border-radius: 30px;
+  padding: 0.6em 1.1em;
+  cursor: pointer;
+  transition: 0.2s linear;
+  font-weight: 600;
+}
+.remove-btn:focus {
+  outline: 2px solid hsl(3, 86%, 64%);
+  outline-offset: 2px;
+  background-color: hsl(226, 11%, 37%);
+}
+.remove-btn:hover {
+  background-color: hsl(3, 71%, 56%);
+  border-color: hsl(3, 71%, 56%);
+  color: hsl(227, 75%, 14%);
+}
+
+.toggle-container {
+  display: flex;
+  align-items: center;
+  width: 50px;
+  height: 25px;
+  background-color: hsl(226, 11%, 37%);
+  border-radius: 30px;
+  padding: 0.1em;
+  cursor: pointer;
+  transition: 0.2s linear;
+}
+.toggle-container:focus {
+  outline: 2px solid hsl(3, 86%, 64%);
+  outline-offset: 2px;
+}
+.toggle-container .toggle-circle {
+  transition: 0.2s linear;
+  height: 22px;
+  width: 22px;
+  border-radius: 50%;
+  background-color: #fff;
+}
+
+.toggled {
+  background-color: hsl(3, 86%, 64%);
+}
+.toggled .toggle-circle {
+  translate: 125% 0;
+}
+
+.light-container {
+  background: linear-gradient(180deg, #EBF2FC 0%, #EEF8F9 100%);
+}
+
+.light-header {
+  background-color: #fff;
+}
+.light-header .dark-light-modes {
+  background-color: hsl(0, 0%, 93%);
+}
+
+.states-container-light {
+  color: hsl(227, 75%, 14%);
+}
+.states-container-light .states-buttons-container button {
+  color: hsl(227, 75%, 14%);
+  background-color: #fff;
+}
+.states-container-light .states-buttons-container .selected {
+  color: #fff;
+  background-color: hsl(3, 86%, 64%);
+}
+
+.extension-light {
+  background-color: #fff;
+  color: hsl(227, 75%, 14%);
+  border: 1px solid hsl(225, 6%, 86%);
+}
+.extension-light .extension-info .extension-description {
+  color: hsl(0, 0%, 37%);
+}
+.extension-light .extension-controls .remove-btn {
+  color: hsl(227, 75%, 14%);
+}
+
+@media (max-width: 62.5rem) {
+  .container {
+    padding: 1em 2em 2em 2em;
+  }
+  #extensions {
+    grid-template-columns: repeat(2, 49%);
+  }
+}
+@media (max-width: 37.5rem) {
+  .container {
+    padding: 1rem;
+  }
+  .states-container {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  #extensions {
+    grid-template-columns: 99%;
+  }
+}/*# sourceMappingURL=main.css.map */

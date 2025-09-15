@@ -1,0 +1,48 @@
+.states-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color:#fff;
+  margin-top:2.3rem;
+}
+
+.states-buttons-container {
+  & button {
+    color:#fff;
+    background-color:hsl(225, 23%, 24%);
+    border:none;
+    padding:.6em 1.3em;
+    font-size:1.2rem;
+    border-radius:30px;
+    cursor:pointer;
+    margin-right:.3rem;
+    transition: .4s linear;
+    font-weight:600;
+
+    &:focus {
+      outline: 2px solid hsl(3, 86%, 64%);
+      outline-offset: 2px;
+      background-color: hsl(226, 11%, 37%);
+    }
+
+    &:hover {
+      background-color: hsl(226, 11%, 37%);
+    }
+  }
+}
+
+.states-buttons-container {
+  & .selected {
+    color:hsl(225, 23%, 24%);
+    background-color: hsl(3, 86%, 64%);
+
+    &:focus {
+      background-color:hsl(3, 86%, 64%);
+      outline-color: #fff;
+    }
+
+    &:hover {
+      background-color:rgba(242, 92, 84, .8);
+    }
+  }
+}

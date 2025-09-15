@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browser Extensions Manager</title>
+  <script src="main.js" defer></script>
+  <link rel="stylesheet" href="./scss-styles/main.css">
+  <link rel="shortcut icon" href="./images/favicon-32x32.png" type="image/x-icon">
+</head>
+<body>
+  <div class="container">
+    <!--
+     The header that contains the logo and the button
+     to manage the different modes
+     -->
+    <header id="header" class="header">
+      <div class="logo">
+        <img src="./images/logo.svg" alt="logo">
+      </div>
+      <div class="dark-light-modes" tabindex="0">
+        <img src="./images/icon-sun.svg" alt="light mode sun">
+      </div>
+    </header>
+
+    <!-- 
+    The container for the buttons to navigate 
+    extensions according to their state
+    -->
+    <section id="states-container" class="states-container">
+      <h1>Extensions List</h1>
+      <div class="states-buttons-container">
+        <button class="all selected">All</button>
+        <button class="active">Active</button>
+        <button class="inactive">Inactive</button>
+      </div>
+    </section>
+
+    <!-- Extensions -->
+     <section class="extensions" id="extensions">
+      
+     </section>
+
+  </div>
+</body>
+</html>
